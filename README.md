@@ -10,7 +10,7 @@ This repository documents my thesis project: the complete design, construction a
 
 📄 The full thesis (in Greek, with English abstract) is available in [`docs/`](docs/).
 
-![Complete system under outdoor test — solar panel, charger, battery and inverter powering an AC lamp](images/outdoor-test-full-system.jpg)
+![Complete autonomous PV system under outdoor test — solar panel, charger, battery and inverter powering an AC lamp](images/outdoor-test-solar-panel.jpg)
 
 ---
 
@@ -128,9 +128,9 @@ The filtered output is a clean, low-distortion sine wave at mains frequency — 
 
 Finally, the whole chain was assembled on a portable board and tested outdoors: **panel → charger → battery → inverter → 230 V lamp**, running fully off-grid.
 
-| Daylight — charging while powering the load | Panel orientation test |
+| Daylight — charging while powering the load | Full system on its portable board |
 |---|---|
-| ![Outdoor test, panel and load](images/outdoor-test-panel-and-load.jpg) | ![Outdoor test, solar panel](images/outdoor-test-solar-panel.jpg) |
+| ![Outdoor test, panel and load](images/outdoor-test-panel-and-load.jpg) | ![Outdoor test, full system](images/outdoor-test-full-system.jpg) |
 
 And the real proof of autonomy — **after dark, on stored solar energy alone**:
 
